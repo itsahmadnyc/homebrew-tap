@@ -1,6 +1,7 @@
 class Procly < Formula
   desc "Process manager with a web panel, health checks and alerts"
   homepage "https://github.com/itsahmadnyc/procly"
+  version "0.3.1" # older Homebrew reads "64" from linux_arm64 in the URL; newer audits call this redundant
   license "MIT"
 
   on_macos do
