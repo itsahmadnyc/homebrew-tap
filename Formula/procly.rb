@@ -1,28 +1,28 @@
 class Procly < Formula
   desc "Process manager with a web panel, health checks and alerts"
   homepage "https://github.com/itsahmadnyc/procly"
-  version "0.4.4" # older Homebrew reads "64" from linux_arm64 in the URL; newer audits call this redundant
+  version "0.4.5" # older Homebrew reads "64" from linux_arm64 in the URL; newer audits call this redundant
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.4/procly_darwin_arm64.tar.gz"
-      sha256 "8645c144537f4515c1368b9ef1cebac7cc72e98089e6ec6868a5f8c71c458438"
+      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.5/procly_darwin_arm64.tar.gz"
+      sha256 "3a9feea002d56d2ef0a7a003853ec87d1a161241560a7ac0365850b9938172ff"
     end
     on_intel do
-      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.4/procly_darwin_amd64.tar.gz"
-      sha256 "2200a6c429133181909ee4b7fd53a528f9b8f58f22c886b0711de3b92060ac8c"
+      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.5/procly_darwin_amd64.tar.gz"
+      sha256 "055f858163e294522066ccdc99f591727b0abb0e289981e2cf815c5966414a36"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.4/procly_linux_arm64.tar.gz"
-      sha256 "fe008d583c1125c76873d61936afb39845e415606009dadf5eb199b704c2297b"
+      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.5/procly_linux_arm64.tar.gz"
+      sha256 "0be41e357fb2b7687ec23daa871053865e8fd23b1fcbf725699dcaf27b51b5a0"
     end
     on_intel do
-      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.4/procly_linux_amd64.tar.gz"
-      sha256 "cd3f18b75513c34f99e32b28bba9b3aacaa30790029f6c91f0d74338dbe2d2f2"
+      url "https://github.com/itsahmadnyc/procly/releases/download/v0.4.5/procly_linux_amd64.tar.gz"
+      sha256 "1b1c9f8a90f3512b319029b657f06c2394fbd9dc817ba26a1ec5d8c1ff26df99"
     end
   end
 
